@@ -2,6 +2,8 @@
 
 # Fundamentos de Almacenamiento de Información
 
+https://andresfelipeoq.github.io/Fundamentos-de-Almacenamiento-de-informaci-n/
+
 **Curso interactivo de bases de datos en 10 módulos: del modelo relacional al despliegue en la nube.**
 
 Docente: Ing. Andrés Felipe Osorio Quintero
@@ -42,41 +44,5 @@ Sitio web dinámico y responsive, en azul y blanco, donde cada módulo es un bot
 - Diseño adaptable a celular, tableta y computador.
 - Navegación con teclado y respeto por la preferencia de movimiento reducido.
 
-## Estructura
 
-```text
-fundamentos-almacenamiento-informacion/
-├── index.html     Estructura de la página
-├── styles.css     Diseño azul y blanco, responsive
-├── script.js      Contenido (DATA) y comportamiento
-└── README.md      Este documento
-```
 
-## Uso con Live Server
-
-1. Abre la carpeta del proyecto en Visual Studio Code.
-2. Instala la extensión **Live Server** si aún no la tienes.
-3. Haz clic derecho sobre `index.html` y elige **Open with Live Server**.
-
-## Publicar en GitHub Pages
-
-1. Crea un repositorio público y sube los cuatro archivos a la raíz.
-2. Ve a **Settings**, luego **Pages**.
-3. En **Source** elige **Deploy from a branch**, rama `main` y carpeta `/ (root)`.
-4. Tu sitio quedará en `https://TU_USUARIO.github.io/NOMBRE_DEL_REPOSITORIO/`.
-
-## Editar el contenido
-
-Todo el texto está en el arreglo `DATA` de `script.js`. Cada tema se escribe así:
-
-```js
-L("Nombre del tema", "Qué es y cómo funciona", "Por qué importa hacia el futuro")
-```
-
----
-
-<div align="center">
-
-*Los datos bien organizados son la base de todo sistema inteligente.*
-
-</div>
